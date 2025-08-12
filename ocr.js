@@ -57,7 +57,7 @@ async function recognizeConfidence(worker, imgPath, psm) {
   try {
     await preprocessImage(input, clean);
 
-    const worker = await createWorker("eng+osd", 3, { logger: () => {} }); // silent
+    const worker = await createWorker("eng+osd+deu", 3, { logger: () => {} }); // silent
     try {
       const PSMs = [1, 3, 4, 6, 11, 12]; // auto/osd, auto, single column, single block, sparse, sparse+osd
       let best = 0;
